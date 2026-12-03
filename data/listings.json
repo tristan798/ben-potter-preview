@@ -1,6 +1,6 @@
 {
   "_comment": "Single source of truth for listings. Edit by hand, or let tools/sync_listings.py write it from a feed. build.py renders both the current-listings and recently-sold pages from here.",
-  "updated": "2026-11-30",
+  "updated": "2026-12-03",
   "source": "harcourts",
   "for_sale": [
     {
@@ -13,7 +13,7 @@
       "bathrooms": 3,
       "land_m2": 475,
       "order": 1,
-      "status_label": "Auction 3rd December at 12.00pm",
+      "status_label": "Price by Negotiation",
       "photo": "img/listings/43-beresford-street-bayswater.jpg"
     },
     {
@@ -53,7 +53,7 @@
       "bathrooms": 3,
       "parking": 1,
       "order": 5,
-      "status_label": "Enquiries Over $1,185,000",
+      "status_label": "Price by Negotiation",
       "photo": "img/listings/2-3-corrella-road-belmont.jpg"
     },
     {
@@ -207,8 +207,8 @@
       "parking": 2,
       "land_m2": 648,
       "order": 6,
-      "photo": "img/listings/13a-bayswater-avenue-bayswater.jpg",
       "sold_on": "2026-08-04",
+      "photo": "img/listings/13a-bayswater-avenue-bayswater.jpg",
       "photo_w": 1600,
       "photo_h": 1066
     },
@@ -234,8 +234,8 @@
       "bathrooms": 3,
       "parking": 1,
       "order": 8,
-      "photo": "img/listings/8-3-corrella-road-belmont.jpg",
       "sold_on": "2026-09-17",
+      "photo": "img/listings/8-3-corrella-road-belmont.jpg",
       "photo_w": 1600,
       "photo_h": 1066
     },
@@ -262,8 +262,8 @@
       "parking": 1,
       "land_m2": 379,
       "order": 10,
-      "photo": "img/listings/16-kiwi-road-devonport.jpg",
       "sold_on": "2026-05-21",
+      "photo": "img/listings/16-kiwi-road-devonport.jpg",
       "photo_w": 1448,
       "photo_h": 965
     },
