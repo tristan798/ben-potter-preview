@@ -905,7 +905,7 @@ def current_listings_body():
     live = data['for_sale']
     cards = ('<div class="cards">\n' + '\n'.join(card(i, depth=d, live=True) for i in live) + '\n      </div>'
              if live else empty_listings(d, 'No homes on the market this week.'))
-    return f'''{header(d, 'sold')}
+    return f'''{header(d, 'listings')}
 
 <main>
   <section class="page-hero" aria-labelledby="pageTitle">
