@@ -121,7 +121,8 @@
       "bathrooms": 2,
       "parking": 2,
       "land_m2": 640,
-      "order": 0
+      "order": 0,
+      "photo": "img/listings/2-merani-street-devonport.jpg"
     },
     {
       "address": "2/3A First Avenue",

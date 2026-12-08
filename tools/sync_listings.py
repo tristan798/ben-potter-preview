@@ -354,12 +354,20 @@ def main():
     # Ben's own photography is better than the portal thumbnail, so those stay put.
     KEEP = ('sold_on', 'photo', 'photo_w', 'photo_h', 'result')
     previous = {i.get('id'): i for i in current.get('sold', [])}
+    was_for_sale = {i.get('id'): i for i in current.get('for_sale', [])}
     for item in sold:
         old = previous.pop(item.get('id'), None)
         if old:
             for k in KEEP:
                 if old.get(k):
                     item[k] = old[k]
+        # A listing that has just sold was for sale last time, with its photo. Their
+        # sold card can come back without one, and the listing then lost its picture.
+        listed = was_for_sale.get(item.get('id'))
+        if listed:
+            for k in ('photo', 'photo_w', 'photo_h'):
+                if listed.get(k) and not item.get(k):
+                    item[k] = listed[k]
     # Sales their pages no longer show are still Ben's history. Keep them, after the
     # ones they do show, so their ordering survives.
     tail = len(sold)
