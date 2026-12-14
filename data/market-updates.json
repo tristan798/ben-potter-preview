@@ -2,6 +2,619 @@
   "_comment": "One entry per monthly Market Update, newest first. Add a month by adding an entry and dropping its PDF in reports/, then running build.py.",
   "editions": [
     {
+      "slug": "november-2026",
+      "period": "November 2026",
+      "published": "2026-12-14",
+      "updated": "2026-12-14",
+      "author": "Ben Potter",
+      "eyebrow": "Peninsula Property Market · November 2026",
+      "h1": "November 2026 Peninsula <em>Property Market Update</em>",
+      "lede": "November sales data and market commentary for Devonport, Belmont, Bayswater, Narrow Neck and Stanley Point.",
+      "seo_title": "November 2026 Peninsula Property Market Update | Ben Potter",
+      "meta": "Devonport Peninsula property market update for November 2026. Explore recent sales, property prices, listing volumes and emerging signs of improving market activity across the Peninsula.",
+      "pdf": "reports/peninsula-sales-statistics-november-2026.pdf",
+      "glance": [
+        [
+          "23",
+          "Sales across the Peninsula in November"
+        ],
+        [
+          "$1,652,522",
+          "Average November sale price"
+        ],
+        [
+          "$1,680,040",
+          "12 month moving average"
+        ],
+        [
+          "130% up",
+          "Monthly sales compared with October"
+        ],
+        [
+          "185",
+          "Sales across 2026 through November"
+        ],
+        [
+          "211",
+          "Sales across the latest 12 months"
+        ],
+        [
+          "24.6% down",
+          "Sales volume against the preceding 12 months"
+        ],
+        [
+          "$1,632,555",
+          "Average sale price across the latest 12 months"
+        ],
+        [
+          "7.5% down",
+          "Average sale price against the preceding 12 months"
+        ],
+        [
+          "2,002",
+          "Active Trade Me listings across the North Shore"
+        ],
+        [
+          "103",
+          "Active Trade Me listings across the Peninsula"
+        ]
+      ],
+      "trend": [
+        {
+          "label": "Jan 22",
+          "value": 2101410
+        },
+        {
+          "label": "Feb 22",
+          "value": 2110978
+        },
+        {
+          "label": "Mar 22",
+          "value": 2112423
+        },
+        {
+          "label": "Apr 22",
+          "value": 2105086
+        },
+        {
+          "label": "May 22",
+          "value": 2086384
+        },
+        {
+          "label": "Jun 22",
+          "value": 2075159
+        },
+        {
+          "label": "Jul 22",
+          "value": 2068059
+        },
+        {
+          "label": "Aug 22",
+          "value": 2058767
+        },
+        {
+          "label": "Sep 22",
+          "value": 1982980
+        },
+        {
+          "label": "Oct 22",
+          "value": 1943152
+        },
+        {
+          "label": "Nov 22",
+          "value": 1968395
+        },
+        {
+          "label": "Dec 22",
+          "value": 1987319
+        },
+        {
+          "label": "Jan 23",
+          "value": 2012727
+        },
+        {
+          "label": "Feb 23",
+          "value": 2031201
+        },
+        {
+          "label": "Mar 23",
+          "value": 2027986
+        },
+        {
+          "label": "Apr 23",
+          "value": 1997097
+        },
+        {
+          "label": "May 23",
+          "value": 1978438
+        },
+        {
+          "label": "Jun 23",
+          "value": 2015159
+        },
+        {
+          "label": "Jul 23",
+          "value": 1977016
+        },
+        {
+          "label": "Aug 23",
+          "value": 1964681
+        },
+        {
+          "label": "Sep 23",
+          "value": 1930254
+        },
+        {
+          "label": "Oct 23",
+          "value": 1942769
+        },
+        {
+          "label": "Nov 23",
+          "value": 1905863
+        },
+        {
+          "label": "Dec 23",
+          "value": 1853998
+        },
+        {
+          "label": "Jan 24",
+          "value": 1800584
+        },
+        {
+          "label": "Feb 24",
+          "value": 1792449
+        },
+        {
+          "label": "Mar 24",
+          "value": 1781119
+        },
+        {
+          "label": "Apr 24",
+          "value": 1748573
+        },
+        {
+          "label": "May 24",
+          "value": 1789943
+        },
+        {
+          "label": "Jun 24",
+          "value": 1722912
+        },
+        {
+          "label": "Jul 24",
+          "value": 1725694
+        },
+        {
+          "label": "Aug 24",
+          "value": 1693015
+        },
+        {
+          "label": "Sep 24",
+          "value": 1716483
+        },
+        {
+          "label": "Oct 24",
+          "value": 1690628
+        },
+        {
+          "label": "Nov 24",
+          "value": 1690359
+        },
+        {
+          "label": "Dec 24",
+          "value": 1697721
+        },
+        {
+          "label": "Jan 25",
+          "value": 1770682
+        },
+        {
+          "label": "Feb 25",
+          "value": 1744392
+        },
+        {
+          "label": "Mar 25",
+          "value": 1750551
+        },
+        {
+          "label": "Apr 25",
+          "value": 1755185
+        },
+        {
+          "label": "May 25",
+          "value": 1716286
+        },
+        {
+          "label": "Jun 25",
+          "value": 1721342
+        },
+        {
+          "label": "Jul 25",
+          "value": 1688509
+        },
+        {
+          "label": "Aug 25",
+          "value": 1717742
+        },
+        {
+          "label": "Sep 25",
+          "value": 1723419
+        },
+        {
+          "label": "Oct 25",
+          "value": 1795444
+        },
+        {
+          "label": "Nov 25",
+          "value": 1786834
+        },
+        {
+          "label": "Dec 25",
+          "value": 1764619
+        },
+        {
+          "label": "Jan 26",
+          "value": 1778093
+        },
+        {
+          "label": "Feb 26",
+          "value": 1776807
+        },
+        {
+          "label": "Mar 26",
+          "value": 1770076
+        },
+        {
+          "label": "Apr 26",
+          "value": 1774897
+        },
+        {
+          "label": "May 26",
+          "value": 1792067
+        },
+        {
+          "label": "Jun 26",
+          "value": 1780834
+        },
+        {
+          "label": "Jul 26",
+          "value": 1797502
+        },
+        {
+          "label": "Aug 26",
+          "value": 1785130
+        },
+        {
+          "label": "Sep 26",
+          "value": 1755259
+        },
+        {
+          "label": "Oct 26",
+          "value": 1689353
+        },
+        {
+          "label": "Nov 26",
+          "value": 1680040
+        }
+      ],
+      "trend_caption": "Twelve month moving average sale price across the Peninsula, January 2022 to November 2026.",
+      "commentary_title": "The return of <em>transaction activity.</em>",
+      "commentary": [
+        "November brought a welcome lift in activity across the Peninsula, with 23 recorded sales, compared with just 10 in October. This takes our year-to-date total to 185 sales, slightly ahead of where we were at the same point in 2024.",
+        "Despite this improvement, sales volumes over the latest 12 months remain 24.6% below the previous period, while the average sale price is down 7.5%. The longer-term pricing trend remains subdued, with the 12-month moving average easing to approximately $1.68 million.",
+        "Interestingly, the number of properties advertised for sale across the North Shore has also eased, from approximately 2,100 to 2,002, with 103 properties currently advertised across Bayswater, Belmont, Devonport, Narrow Neck and Stanley Point. An increase in transactions alongside a reduction in available stock is an encouraging combination, although we will need to see this trend continue.",
+        "As discussed last month, periods of unusually low transaction activity cannot necessarily be expected to continue indefinitely. Historically, December has been a relatively productive month for Peninsula sales, and November’s improvement may be an early indication that buyers and sellers are beginning to find common ground.",
+        "From what we are seeing on the ground, buyers remain selective, but they are prepared to act when they see value. While a sustained recovery in prices may take longer, improving sales activity would be a positive step towards a healthier and more balanced property market heading into 2027."
+      ],
+      "sales_title": "November Peninsula <em>sales.</em>",
+      "sales_source": "Individual sales from the REINZ property export for November 2026, subject to the REINZ Authorised User Agreement. Listed by sale date, most recent first.",
+      "sales": [
+        {
+          "address": "601/45 Stanley Point Road",
+          "suburb": "Stanley Point",
+          "price": 1350000,
+          "date": "27 Nov 2026",
+          "beds": 2,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": "Strata"
+        },
+        {
+          "address": "2/68 Norwood Road",
+          "suburb": "Bayswater",
+          "price": 1168000,
+          "date": "27 Nov 2026",
+          "beds": 4,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": "Cross lease"
+        },
+        {
+          "address": "16 Ewen Alison Avenue",
+          "suburb": "Devonport",
+          "price": 2810000,
+          "date": "27 Nov 2026",
+          "beds": 4,
+          "method": "Auction",
+          "floor": 0,
+          "land": 670,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "7A Abbotsford Terrace",
+          "suburb": "Devonport",
+          "price": 1660000,
+          "date": "27 Nov 2026",
+          "beds": 3,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": "Cross lease"
+        },
+        {
+          "address": "1/103 Vauxhall Road",
+          "suburb": "Narrow Neck",
+          "price": 1020000,
+          "date": "27 Nov 2026",
+          "beds": 2,
+          "method": "Private treaty",
+          "floor": 70,
+          "land": 0,
+          "tenure": "Cross lease"
+        },
+        {
+          "address": "2/62 Norwood Road",
+          "suburb": "Bayswater",
+          "price": 1520000,
+          "date": "24 Nov 2026",
+          "beds": 4,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": "Cross lease"
+        },
+        {
+          "address": "1/12 Maleme Avenue",
+          "suburb": "Belmont",
+          "price": 900000,
+          "date": "20 Nov 2026",
+          "beds": 2,
+          "method": "Tender",
+          "floor": 110,
+          "land": 0,
+          "tenure": "Cross lease"
+        },
+        {
+          "address": "125 Vauxhall Road",
+          "suburb": "Narrow Neck",
+          "price": 2310000,
+          "date": "20 Nov 2026",
+          "beds": "Not recorded",
+          "method": "Private treaty",
+          "floor": 183,
+          "land": 711,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "32 William Bond Street",
+          "suburb": "Stanley Point",
+          "price": 1950000,
+          "date": "19 Nov 2026",
+          "beds": 2,
+          "method": "Auction",
+          "floor": 0,
+          "land": 541,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "53C Eversleigh Road",
+          "suburb": "Belmont",
+          "price": 1475000,
+          "date": "17 Nov 2026",
+          "beds": 4,
+          "method": "Private treaty",
+          "floor": 168,
+          "land": 170,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "4B Corrella Road",
+          "suburb": "Belmont",
+          "price": 1200000,
+          "date": "17 Nov 2026",
+          "beds": "Not recorded",
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": ""
+        },
+        {
+          "address": "4 Corrella Road",
+          "suburb": "Belmont",
+          "price": 1300000,
+          "date": "17 Nov 2026",
+          "beds": "Not recorded",
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": ""
+        },
+        {
+          "address": "7 Beresford Street",
+          "suburb": "Bayswater",
+          "price": 2500000,
+          "date": "13 Nov 2026",
+          "beds": 5,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 1454,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "2/145 Victoria Road",
+          "suburb": "Devonport",
+          "price": 1400000,
+          "date": "13 Nov 2026",
+          "beds": 3,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": "Strata"
+        },
+        {
+          "address": "6 Tainui Road",
+          "suburb": "Devonport",
+          "price": 2400000,
+          "date": "12 Nov 2026",
+          "beds": 3,
+          "method": "Auction",
+          "floor": 150,
+          "land": 465,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "96 Ngataringa Road",
+          "suburb": "Devonport",
+          "price": 2160000,
+          "date": "10 Nov 2026",
+          "beds": 4,
+          "method": "Tender",
+          "floor": 0,
+          "land": 928,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "2/16 Handley Avenue",
+          "suburb": "Narrow Neck",
+          "price": 1140000,
+          "date": "9 Nov 2026",
+          "beds": 3,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "2/3A First Avenue",
+          "suburb": "Stanley Point",
+          "price": 875000,
+          "date": "4 Nov 2026",
+          "beds": 2,
+          "method": "Private treaty",
+          "floor": 65,
+          "land": 0,
+          "tenure": "Cross lease"
+        },
+        {
+          "address": "1/3A First Avenue",
+          "suburb": "Stanley Point",
+          "price": 875000,
+          "date": "4 Nov 2026",
+          "beds": 2,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 0,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "50A Philomel Crescent",
+          "suburb": "Bayswater",
+          "price": 1640000,
+          "date": "4 Nov 2026",
+          "beds": 4,
+          "method": "Tender",
+          "floor": 0,
+          "land": 451,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "1/76 Wairoa Road",
+          "suburb": "Narrow Neck",
+          "price": 2100000,
+          "date": "3 Nov 2026",
+          "beds": 3,
+          "method": "Private treaty",
+          "floor": 180,
+          "land": 0,
+          "tenure": "Strata"
+        },
+        {
+          "address": "61 Vauxhall Road",
+          "suburb": "Devonport",
+          "price": 1845000,
+          "date": "3 Nov 2026",
+          "beds": 4,
+          "method": "Private treaty",
+          "floor": 130,
+          "land": 425,
+          "tenure": "Freehold"
+        },
+        {
+          "address": "23 Cambridge Terrace",
+          "suburb": "Devonport",
+          "price": 2410000,
+          "date": "2 Nov 2026",
+          "beds": 3,
+          "method": "Private treaty",
+          "floor": 0,
+          "land": 625,
+          "tenure": "Freehold"
+        }
+      ],
+      "suburbs": [
+        {
+          "name": "Devonport",
+          "link": "devonport-real-estate/",
+          "sales": 78,
+          "prior_sales": 117,
+          "avg": 1796856,
+          "prior_avg": 1992112,
+          "note": "Devonport recorded 78 sales during the latest 12 months compared with 117 in the preceding period, down 33.3%. The average sale price was approximately $1.797m, down 9.8%, and detached residences averaged approximately $1.988m. More on <a href=\"{root}devonport-real-estate/\">Devonport real estate</a>."
+        },
+        {
+          "name": "Belmont",
+          "link": "belmont-real-estate/",
+          "sales": 40,
+          "prior_sales": 68,
+          "avg": 1469747,
+          "prior_avg": 1606515,
+          "note": "Belmont recorded 40 sales during the latest 12 months compared with 68 previously, down 41.2%. The average sale price was approximately $1.470m, down 8.5%. Detached residences averaged approximately $1.592m, while townhouses averaged approximately $1.182m. More on <a href=\"{root}belmont-real-estate/\">Belmont real estate</a>."
+        },
+        {
+          "name": "Bayswater",
+          "link": "bayswater-real-estate/",
+          "sales": 34,
+          "prior_sales": 51,
+          "avg": 1565500,
+          "prior_avg": 1349025,
+          "note": "Bayswater recorded 34 sales during the latest 12 months compared with 51 previously, down 33.3%. The average sale price was approximately $1.566m, up 16.0%. With a relatively small number of transactions and a changing mix of properties sold, the price increase should be read with caution. More on <a href=\"{root}bayswater-real-estate/\">Bayswater real estate</a>."
+        },
+        {
+          "name": "Narrow Neck",
+          "link": null,
+          "sales": 38,
+          "prior_sales": 30,
+          "avg": 1545039,
+          "prior_avg": 1743850,
+          "note": "Narrow Neck recorded 38 sales during the latest 12 months compared with 30 previously, up 26.7%. The average sale price was approximately $1.545m, down 11.4%, another example of activity and price direction not necessarily moving together."
+        },
+        {
+          "name": "Stanley Point",
+          "link": null,
+          "sales": 21,
+          "prior_sales": 14,
+          "avg": 1599333,
+          "prior_avg": 2210715,
+          "note": "Stanley Point recorded 21 sales during the latest 12 months compared with 14 previously, up 50.0%. The average sale price was approximately $1.599m, down 27.7%. Seven of those sales were apartments or units, compared with one in the preceding period, so the change in mix explains much of the lower average."
+        }
+      ],
+      "cta_title": "Thinking of selling on the Peninsula?",
+      "cta_body": "If you would like to understand where your property sits in the current market, book a free appraisal with Ben, or read his <a href=\"../../free-selling-guide/\">free selling guide</a>.",
+      "source": "Figures are drawn from REINZ data covering Bayswater, Belmont, Devonport, Narrow Neck and Stanley Point. Active listing figures are from a Trade Me snapshot taken on 9 December 2026."
+    },
+    {
       "slug": "october-2026",
       "period": "October 2026",
       "published": "2026-11-17",

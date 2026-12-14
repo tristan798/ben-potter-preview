@@ -1006,11 +1006,12 @@ def market_index_body():
     d = 1
     eds = MU.load()
     cards = []
-    for e in eds:
+    for i, e in enumerate(eds):
         glance = e.get('glance') or []
         bits = ''.join(f'<li><b>{v}</b><span>{t}</span></li>' for v, t in glance[:3])
-        cards.append(f'''        <a class="mu-card" href="{rel(d)}{e["path"]}">
-          <p class="label blue">{e["period"]}</p>
+        latest = i == 0
+        cards.append(f'''        <a class="mu-card{' is-latest' if latest else ''}" href="{rel(d)}{e["path"]}">
+          <p class="label blue">{'Latest update · ' if latest else ''}{e["period"]}</p>
           <h3>{strip_em(e["h1"])}</h3>
           <p class="mu-card-lede">{e["lede"]}</p>
           <ul class="mu-card-stats">{bits}</ul>
@@ -1130,6 +1131,24 @@ def market_edition_body(e):
     suburbs = '\n'.join(subs)
 
     chart = MU.trend_svg(e['trend']) if e.get('trend') else ''
+
+    # Editions are newest first, so the one before is newer and the one after is older.
+    eds = MU.load()
+    i = [x['slug'] for x in eds].index(e['slug'])
+    older = eds[i + 1] if i + 1 < len(eds) else None
+    newer = eds[i - 1] if i > 0 else None
+    pager = ''
+    if older or newer:
+        o = (f'<a class="quietlink" href="{rel(d)}{older["path"]}" rel="prev">{ARROW} {older["period"]} update</a>'
+             if older else '<span></span>')
+        n = (f'<a class="quietlink" href="{rel(d)}{newer["path"]}" rel="next">{newer["period"]} update {ARROW}</a>'
+             if newer else '')
+        pager = f'''
+  <nav class="wrap mu-pager" aria-label="Other monthly updates">
+    {o}
+    {n}
+  </nav>
+'''
     pdf = e.get('pdf')
     pdf_btn = (f'''<a class="btn btn-blue" href="{rel(d)}download/?f={e['slug']}" target="_blank" rel="noopener">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 19h14"/></svg>
@@ -1196,7 +1215,7 @@ def market_edition_body(e):
       </div>
     </div>
   </section>
-{perspective_section}
+{perspective_section}{pager}
   <section class="section funnel-close">
     <div class="wrap">
       <h2>{e.get('cta_title','Thinking of selling?')}</h2>
@@ -1530,8 +1549,9 @@ def schema_for(page):
         graph.append(faq_schema(C.FAQ_HOME, url))
     else:
         crumb_items = [{"@type": "ListItem", "position": 1, "name": "Home", "item": C.SITE + "/"}]
-        for i, (label, _) in enumerate(page['crumbs'], start=2):
-            crumb_items.append({"@type": "ListItem", "position": i, "name": esc(label), "item": url})
+        for i, (label, link) in enumerate(page['crumbs'], start=2):
+            crumb_items.append({"@type": "ListItem", "position": i, "name": esc(label),
+                                "item": C.SITE + "/" + link if link else url})
         graph.append({"@type": "BreadcrumbList", "@id": url + "#breadcrumb", "itemListElement": crumb_items})
         ed = page.get('edition')
         if ed:

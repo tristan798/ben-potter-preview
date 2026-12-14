@@ -132,6 +132,7 @@
 
   /* Stats */
   .stats{background:var(--ink); color:var(--fg); border-top:1px solid var(--rule)}
+  .mu-pager [rel=prev] svg{transform:scaleX(-1)}
   .stats .wrap{display:grid; grid-template-columns:repeat(3, minmax(0,1fr))}
   .stat{padding:clamp(18px, 3.6vh, 38px) 40px clamp(20px, 3.8vh, 40px) 0; display:flex; flex-direction:column; gap:clamp(4px, 1vh, 10px); border-right:1px solid var(--rule)}
   .stat + .stat{padding-left:40px}
@@ -574,6 +575,8 @@
   .mu-card-stats b{font-family:var(--display); font-weight:500; font-size:1.15rem; letter-spacing:-.02em}
   .mu-card-stats span{font-family:var(--sans); font-size:.6rem; letter-spacing:.14em; text-transform:uppercase; color:var(--mute); max-width:22ch}
   .mu-card .card-status{margin-top:18px}
+  .mu-card.is-latest h3{font-size:clamp(1.9rem, 3.4vw, 2.8rem)}
+  .mu-pager{display:flex; justify-content:space-between; gap:20px; flex-wrap:wrap; padding-block:28px; border-top:1px solid var(--rule)}
 
   .guide-grid{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,.82fr);
     gap:clamp(32px, 5vw, 72px); align-items:center}
